@@ -1,0 +1,184 @@
+site,country,region,year,metric_category,metric_name,metric_value,unit,target_value,source_system,source_file,load_date
+Paracatu,Brazil,South America,2023,Production,Ore processed,44973.4,kt,46323.0,Operations Reporting,production_2023.csv,2026-06-23
+Paracatu,Brazil,South America,2023,Production,Gold equivalent ounces produced,429.1,koz,451.0,Operations Reporting,production_2023.csv,2026-06-23
+Paracatu,Brazil,South America,2023,Energy,Total energy consumed,3769644.0,GJ,3656555.0,Sustainability Reporting,energy_2023.csv,2026-06-23
+Paracatu,Brazil,South America,2023,Energy,Renewable energy consumed,1459853.0,GJ,1576641.0,Sustainability Reporting,energy_2023.csv,2026-06-23
+Paracatu,Brazil,South America,2023,Water,Water withdrawn,15218818.0,m3,14610065.0,Environmental Reporting,water_2023.csv,2026-06-23
+Paracatu,Brazil,South America,2023,Water,Water recycled,9549767.0,m3,10122753.0,Environmental Reporting,water_2023.csv,2026-06-23
+Paracatu,Brazil,South America,2023,GHG Emissions,Scope 1 emissions,272723.0,tonnes CO2e,259087.0,Environmental Reporting,ghg_emissions_2023.csv,2026-06-23
+Paracatu,Brazil,South America,2023,GHG Emissions,Scope 2 emissions,89017.0,tonnes CO2e,83676.0,Environmental Reporting,ghg_emissions_2023.csv,2026-06-23
+Paracatu,Brazil,South America,2023,Safety,TRIFR,0.56,rate,0.48,Safety Reporting,safety_2023.csv,2026-06-23
+Paracatu,Brazil,South America,2023,Community,Community investment,2090622.0,USD,2132434.0,Community Reporting,community_2023.csv,2026-06-23
+Tasiast,Mauritania,Africa,2023,Production,Ore processed,37164.1,kt,38279.0,Operations Reporting,production_2023.csv,2026-06-23
+Tasiast,Mauritania,Africa,2023,Production,Gold equivalent ounces produced,411.1,koz,432.0,Operations Reporting,production_2023.csv,2026-06-23
+Tasiast,Mauritania,Africa,2023,Energy,Total energy consumed,3197151.0,GJ,3101236.0,Sustainability Reporting,energy_2023.csv,2026-06-23
+Tasiast,Mauritania,Africa,2023,Energy,Renewable energy consumed,1286139.0,GJ,1389030.0,Sustainability Reporting,energy_2023.csv,2026-06-23
+Tasiast,Mauritania,Africa,2023,Water,Water withdrawn,13283088.0,m3,12751764.0,Environmental Reporting,water_2023.csv,2026-06-23
+Tasiast,Mauritania,Africa,2023,Water,Water recycled,8274675.0,m3,8771156.0,Environmental Reporting,water_2023.csv,2026-06-23
+Tasiast,Mauritania,Africa,2023,GHG Emissions,Scope 1 emissions,216856.0,tonnes CO2e,206013.0,Environmental Reporting,ghg_emissions_2023.csv,2026-06-23
+Tasiast,Mauritania,Africa,2023,GHG Emissions,Scope 2 emissions,85522.0,tonnes CO2e,80391.0,Environmental Reporting,ghg_emissions_2023.csv,2026-06-23
+Tasiast,Mauritania,Africa,2023,Safety,TRIFR,0.52,rate,0.44,Safety Reporting,safety_2023.csv,2026-06-23
+Tasiast,Mauritania,Africa,2023,Community,Community investment,1841941.0,USD,1878780.0,Community Reporting,community_2023.csv,2026-06-23
+Fort Knox,United States,North America,2023,Production,Ore processed,30171.5,kt,31077.0,Operations Reporting,production_2023.csv,2026-06-23
+Fort Knox,United States,North America,2023,Production,Gold equivalent ounces produced,313.2,koz,329.0,Operations Reporting,production_2023.csv,2026-06-23
+Fort Knox,United States,North America,2023,Energy,Total energy consumed,2491448.0,GJ,2416705.0,Sustainability Reporting,energy_2023.csv,2026-06-23
+Fort Knox,United States,North America,2023,Energy,Renewable energy consumed,943696.0,GJ,1019192.0,Sustainability Reporting,energy_2023.csv,2026-06-23
+Fort Knox,United States,North America,2023,Water,Water withdrawn,10289401.0,m3,9877825.0,Environmental Reporting,water_2023.csv,2026-06-23
+Fort Knox,United States,North America,2023,Water,Water recycled,5913638.0,m3,6268456.0,Environmental Reporting,water_2023.csv,2026-06-23
+Fort Knox,United States,North America,2023,GHG Emissions,Scope 1 emissions,156857.0,tonnes CO2e,149014.0,Environmental Reporting,ghg_emissions_2023.csv,2026-06-23
+Fort Knox,United States,North America,2023,GHG Emissions,Scope 2 emissions,58301.0,tonnes CO2e,54803.0,Environmental Reporting,ghg_emissions_2023.csv,2026-06-23
+Fort Knox,United States,North America,2023,Safety,TRIFR,0.39,rate,0.33,Safety Reporting,safety_2023.csv,2026-06-23
+Fort Knox,United States,North America,2023,Community,Community investment,1502682.0,USD,1532736.0,Community Reporting,community_2023.csv,2026-06-23
+Bald Mountain,United States,North America,2023,Production,Ore processed,26627.2,kt,27426.0,Operations Reporting,production_2023.csv,2026-06-23
+Bald Mountain,United States,North America,2023,Production,Gold equivalent ounces produced,277.7,koz,292.0,Operations Reporting,production_2023.csv,2026-06-23
+Bald Mountain,United States,North America,2023,Energy,Total energy consumed,2269077.0,GJ,2201005.0,Sustainability Reporting,energy_2023.csv,2026-06-23
+Bald Mountain,United States,North America,2023,Energy,Renewable energy consumed,947959.0,GJ,1023796.0,Sustainability Reporting,energy_2023.csv,2026-06-23
+Bald Mountain,United States,North America,2023,Water,Water withdrawn,8295584.0,m3,7963761.0,Environmental Reporting,water_2023.csv,2026-06-23
+Bald Mountain,United States,North America,2023,Water,Water recycled,5402613.0,m3,5726770.0,Environmental Reporting,water_2023.csv,2026-06-23
+Bald Mountain,United States,North America,2023,GHG Emissions,Scope 1 emissions,155853.0,tonnes CO2e,148060.0,Environmental Reporting,ghg_emissions_2023.csv,2026-06-23
+Bald Mountain,United States,North America,2023,GHG Emissions,Scope 2 emissions,56033.0,tonnes CO2e,52671.0,Environmental Reporting,ghg_emissions_2023.csv,2026-06-23
+Bald Mountain,United States,North America,2023,Safety,TRIFR,0.34,rate,0.29,Safety Reporting,safety_2023.csv,2026-06-23
+Bald Mountain,United States,North America,2023,Community,Community investment,1320392.0,USD,1346800.0,Community Reporting,community_2023.csv,2026-06-23
+Round Mountain,United States,North America,2023,Production,Ore processed,31452.9,kt,32396.0,Operations Reporting,production_2023.csv,2026-06-23
+Round Mountain,United States,North America,2023,Production,Gold equivalent ounces produced,298.1,koz,313.0,Operations Reporting,production_2023.csv,2026-06-23
+Round Mountain,United States,North America,2023,Energy,Total energy consumed,2589339.0,GJ,2511659.0,Sustainability Reporting,energy_2023.csv,2026-06-23
+Round Mountain,United States,North America,2023,Energy,Renewable energy consumed,1021864.0,GJ,1103613.0,Sustainability Reporting,energy_2023.csv,2026-06-23
+Round Mountain,United States,North America,2023,Water,Water withdrawn,9469448.0,m3,9090670.0,Environmental Reporting,water_2023.csv,2026-06-23
+Round Mountain,United States,North America,2023,Water,Water recycled,6154712.0,m3,6523995.0,Environmental Reporting,water_2023.csv,2026-06-23
+Round Mountain,United States,North America,2023,GHG Emissions,Scope 1 emissions,166318.0,tonnes CO2e,158002.0,Environmental Reporting,ghg_emissions_2023.csv,2026-06-23
+Round Mountain,United States,North America,2023,GHG Emissions,Scope 2 emissions,63644.0,tonnes CO2e,59825.0,Environmental Reporting,ghg_emissions_2023.csv,2026-06-23
+Round Mountain,United States,North America,2023,Safety,TRIFR,0.4,rate,0.34,Safety Reporting,safety_2023.csv,2026-06-23
+Round Mountain,United States,North America,2023,Community,Community investment,1531252.0,USD,1561877.0,Community Reporting,community_2023.csv,2026-06-23
+La Coipa,Chile,South America,2023,Production,Ore processed,21539.1,kt,22185.0,Operations Reporting,production_2023.csv,2026-06-23
+La Coipa,Chile,South America,2023,Production,Gold equivalent ounces produced,221.4,koz,232.0,Operations Reporting,production_2023.csv,2026-06-23
+La Coipa,Chile,South America,2023,Energy,Total energy consumed,1882303.0,GJ,1825834.0,Sustainability Reporting,energy_2023.csv,2026-06-23
+La Coipa,Chile,South America,2023,Energy,Renewable energy consumed,817109.0,GJ,882478.0,Sustainability Reporting,energy_2023.csv,2026-06-23
+La Coipa,Chile,South America,2023,Water,Water withdrawn,7505663.0,m3,7205436.0,Environmental Reporting,water_2023.csv,2026-06-23
+La Coipa,Chile,South America,2023,Water,Water recycled,4724682.0,m3,5008163.0,Environmental Reporting,water_2023.csv,2026-06-23
+La Coipa,Chile,South America,2023,GHG Emissions,Scope 1 emissions,121559.0,tonnes CO2e,115481.0,Environmental Reporting,ghg_emissions_2023.csv,2026-06-23
+La Coipa,Chile,South America,2023,GHG Emissions,Scope 2 emissions,49405.0,tonnes CO2e,46441.0,Environmental Reporting,ghg_emissions_2023.csv,2026-06-23
+La Coipa,Chile,South America,2023,Safety,TRIFR,0.27,rate,0.23,Safety Reporting,safety_2023.csv,2026-06-23
+La Coipa,Chile,South America,2023,Community,Community investment,1108549.0,USD,1130720.0,Community Reporting,community_2023.csv,2026-06-23
+Paracatu,Brazil,South America,2024,Production,Ore processed,50465.6,kt,51980.0,Operations Reporting,production_2024.csv,2026-06-23
+Paracatu,Brazil,South America,2024,Production,Gold equivalent ounces produced,505.1,koz,530.0,Operations Reporting,production_2024.csv,2026-06-23
+Paracatu,Brazil,South America,2024,Energy,Total energy consumed,4197906.0,GJ,4071969.0,Sustainability Reporting,energy_2024.csv,2026-06-23
+Paracatu,Brazil,South America,2024,Energy,Renewable energy consumed,1673000.0,GJ,1806840.0,Sustainability Reporting,energy_2024.csv,2026-06-23
+Paracatu,Brazil,South America,2024,Water,Water withdrawn,16455758.0,m3,15797528.0,Environmental Reporting,water_2024.csv,2026-06-23
+Paracatu,Brazil,South America,2024,Water,Water recycled,10316301.0,m3,10935279.0,Environmental Reporting,water_2024.csv,2026-06-23
+Paracatu,Brazil,South America,2024,GHG Emissions,Scope 1 emissions,261165.0,tonnes CO2e,248107.0,Environmental Reporting,ghg_emissions_2024.csv,2026-06-23
+Paracatu,Brazil,South America,2024,GHG Emissions,Scope 2 emissions,93809.0,tonnes CO2e,88180.0,Environmental Reporting,ghg_emissions_2024.csv,2026-06-23
+Paracatu,Brazil,South America,2024,Safety,TRIFR,0.58,rate,0.49,Safety Reporting,safety_2024.csv,2026-06-23
+Paracatu,Brazil,South America,2024,Community,Community investment,2315627.0,USD,2361940.0,Community Reporting,community_2024.csv,2026-06-23
+Tasiast,Mauritania,Africa,2024,Production,Ore processed,39485.6,kt,40670.0,Operations Reporting,production_2024.csv,2026-06-23
+Tasiast,Mauritania,Africa,2024,Production,Gold equivalent ounces produced,468.0,koz,491.0,Operations Reporting,production_2024.csv,2026-06-23
+Tasiast,Mauritania,Africa,2024,Energy,Total energy consumed,3901605.0,GJ,3784557.0,Sustainability Reporting,energy_2024.csv,2026-06-23
+Tasiast,Mauritania,Africa,2024,Energy,Renewable energy consumed,1394876.0,GJ,1506466.0,Sustainability Reporting,energy_2024.csv,2026-06-23
+Tasiast,Mauritania,Africa,2024,Water,Water withdrawn,14143209.0,m3,13577481.0,Environmental Reporting,water_2024.csv,2026-06-23
+Tasiast,Mauritania,Africa,2024,Water,Water recycled,8594052.0,m3,9109695.0,Environmental Reporting,water_2024.csv,2026-06-23
+Tasiast,Mauritania,Africa,2024,GHG Emissions,Scope 1 emissions,257518.0,tonnes CO2e,244642.0,Environmental Reporting,ghg_emissions_2024.csv,2026-06-23
+Tasiast,Mauritania,Africa,2024,GHG Emissions,Scope 2 emissions,89109.0,tonnes CO2e,83762.0,Environmental Reporting,ghg_emissions_2024.csv,2026-06-23
+Tasiast,Mauritania,Africa,2024,Safety,TRIFR,0.51,rate,0.43,Safety Reporting,safety_2024.csv,2026-06-23
+Tasiast,Mauritania,Africa,2024,Community,Community investment,2041252.0,USD,2082077.0,Community Reporting,community_2024.csv,2026-06-23
+Fort Knox,United States,North America,2024,Production,Ore processed,30900.5,kt,31828.0,Operations Reporting,production_2024.csv,2026-06-23
+Fort Knox,United States,North America,2024,Production,Gold equivalent ounces produced,310.7,koz,326.0,Operations Reporting,production_2024.csv,2026-06-23
+Fort Knox,United States,North America,2024,Energy,Total energy consumed,2756812.0,GJ,2674108.0,Sustainability Reporting,energy_2024.csv,2026-06-23
+Fort Knox,United States,North America,2024,Energy,Renewable energy consumed,1130130.0,GJ,1220540.0,Sustainability Reporting,energy_2024.csv,2026-06-23
+Fort Knox,United States,North America,2024,Water,Water withdrawn,10035822.0,m3,9634389.0,Environmental Reporting,water_2024.csv,2026-06-23
+Fort Knox,United States,North America,2024,Water,Water recycled,6169890.0,m3,6540083.0,Environmental Reporting,water_2024.csv,2026-06-23
+Fort Knox,United States,North America,2024,GHG Emissions,Scope 1 emissions,192710.0,tonnes CO2e,183074.0,Environmental Reporting,ghg_emissions_2024.csv,2026-06-23
+Fort Knox,United States,North America,2024,GHG Emissions,Scope 2 emissions,66401.0,tonnes CO2e,62417.0,Environmental Reporting,ghg_emissions_2024.csv,2026-06-23
+Fort Knox,United States,North America,2024,Safety,TRIFR,0.37,rate,0.31,Safety Reporting,safety_2024.csv,2026-06-23
+Fort Knox,United States,North America,2024,Community,Community investment,1458554.0,USD,1487725.0,Community Reporting,community_2024.csv,2026-06-23
+Bald Mountain,United States,North America,2024,Production,Ore processed,25313.7,kt,26073.0,Operations Reporting,production_2024.csv,2026-06-23
+Bald Mountain,United States,North America,2024,Production,Gold equivalent ounces produced,290.8,koz,305.0,Operations Reporting,production_2024.csv,2026-06-23
+Bald Mountain,United States,North America,2024,Energy,Total energy consumed,2512158.0,GJ,2436793.0,Sustainability Reporting,energy_2024.csv,2026-06-23
+Bald Mountain,United States,North America,2024,Energy,Renewable energy consumed,925824.0,GJ,999890.0,Sustainability Reporting,energy_2024.csv,2026-06-23
+Bald Mountain,United States,North America,2024,Water,Water withdrawn,8371480.0,m3,8036621.0,Environmental Reporting,water_2024.csv,2026-06-23
+Bald Mountain,United States,North America,2024,Water,Water recycled,5592037.0,m3,5927559.0,Environmental Reporting,water_2024.csv,2026-06-23
+Bald Mountain,United States,North America,2024,GHG Emissions,Scope 1 emissions,170002.0,tonnes CO2e,161502.0,Environmental Reporting,ghg_emissions_2024.csv,2026-06-23
+Bald Mountain,United States,North America,2024,GHG Emissions,Scope 2 emissions,58773.0,tonnes CO2e,55247.0,Environmental Reporting,ghg_emissions_2024.csv,2026-06-23
+Bald Mountain,United States,North America,2024,Safety,TRIFR,0.37,rate,0.31,Safety Reporting,safety_2024.csv,2026-06-23
+Bald Mountain,United States,North America,2024,Community,Community investment,1467593.0,USD,1496945.0,Community Reporting,community_2024.csv,2026-06-23
+Round Mountain,United States,North America,2024,Production,Ore processed,29867.5,kt,30764.0,Operations Reporting,production_2024.csv,2026-06-23
+Round Mountain,United States,North America,2024,Production,Gold equivalent ounces produced,354.1,koz,372.0,Operations Reporting,production_2024.csv,2026-06-23
+Round Mountain,United States,North America,2024,Energy,Total energy consumed,2963732.0,GJ,2874820.0,Sustainability Reporting,energy_2024.csv,2026-06-23
+Round Mountain,United States,North America,2024,Energy,Renewable energy consumed,1131655.0,GJ,1222187.0,Sustainability Reporting,energy_2024.csv,2026-06-23
+Round Mountain,United States,North America,2024,Water,Water withdrawn,10397074.0,m3,9981191.0,Environmental Reporting,water_2024.csv,2026-06-23
+Round Mountain,United States,North America,2024,Water,Water recycled,6994269.0,m3,7413925.0,Environmental Reporting,water_2024.csv,2026-06-23
+Round Mountain,United States,North America,2024,GHG Emissions,Scope 1 emissions,177253.0,tonnes CO2e,168390.0,Environmental Reporting,ghg_emissions_2024.csv,2026-06-23
+Round Mountain,United States,North America,2024,GHG Emissions,Scope 2 emissions,69467.0,tonnes CO2e,65299.0,Environmental Reporting,ghg_emissions_2024.csv,2026-06-23
+Round Mountain,United States,North America,2024,Safety,TRIFR,0.41,rate,0.35,Safety Reporting,safety_2024.csv,2026-06-23
+Round Mountain,United States,North America,2024,Community,Community investment,1785897.0,USD,1821615.0,Community Reporting,community_2024.csv,2026-06-23
+La Coipa,Chile,South America,2024,Production,Ore processed,24807.2,kt,25551.0,Operations Reporting,production_2024.csv,2026-06-23
+La Coipa,Chile,South America,2024,Production,Gold equivalent ounces produced,237.6,koz,249.0,Operations Reporting,production_2024.csv,2026-06-23
+La Coipa,Chile,South America,2024,Energy,Total energy consumed,2080195.0,GJ,2017789.0,Sustainability Reporting,energy_2024.csv,2026-06-23
+La Coipa,Chile,South America,2024,Energy,Renewable energy consumed,770725.0,GJ,832383.0,Sustainability Reporting,energy_2024.csv,2026-06-23
+La Coipa,Chile,South America,2024,Water,Water withdrawn,8314960.0,m3,7982362.0,Environmental Reporting,water_2024.csv,2026-06-23
+La Coipa,Chile,South America,2024,Water,Water recycled,5232858.0,m3,5546829.0,Environmental Reporting,water_2024.csv,2026-06-23
+La Coipa,Chile,South America,2024,GHG Emissions,Scope 1 emissions,132098.0,tonnes CO2e,125493.0,Environmental Reporting,ghg_emissions_2024.csv,2026-06-23
+La Coipa,Chile,South America,2024,GHG Emissions,Scope 2 emissions,51827.0,tonnes CO2e,48717.0,Environmental Reporting,ghg_emissions_2024.csv,2026-06-23
+La Coipa,Chile,South America,2024,Safety,TRIFR,0.3,rate,0.26,Safety Reporting,safety_2024.csv,2026-06-23
+La Coipa,Chile,South America,2024,Community,Community investment,1135706.0,USD,1158420.0,Community Reporting,community_2024.csv,2026-06-23
+Paracatu,Brazil,South America,2025,Production,Ore processed,51691.6,kt,53242.0,Operations Reporting,production_2025.csv,2026-06-23
+Paracatu,Brazil,South America,2025,Production,Gold equivalent ounces produced,526.9,koz,553.0,Operations Reporting,production_2025.csv,2026-06-23
+Paracatu,Brazil,South America,2025,Energy,Total energy consumed,4606181.0,GJ,4467996.0,Sustainability Reporting,energy_2025.csv,2026-06-23
+Paracatu,Brazil,South America,2025,Energy,Renewable energy consumed,1730865.0,GJ,1869334.0,Sustainability Reporting,energy_2025.csv,2026-06-23
+Paracatu,Brazil,South America,2025,Water,Water withdrawn,15214633.0,m3,14606048.0,Environmental Reporting,water_2025.csv,2026-06-23
+Paracatu,Brazil,South America,2025,Water,Water recycled,10178147.0,m3,10788836.0,Environmental Reporting,water_2025.csv,2026-06-23
+Paracatu,Brazil,South America,2025,GHG Emissions,Scope 1 emissions,267131.0,tonnes CO2e,253774.0,Environmental Reporting,ghg_emissions_2025.csv,2026-06-23
+Paracatu,Brazil,South America,2025,GHG Emissions,Scope 2 emissions,114863.0,tonnes CO2e,107971.0,Environmental Reporting,ghg_emissions_2025.csv,2026-06-23
+Paracatu,Brazil,South America,2025,Safety,TRIFR,0.67,rate,0.57,Safety Reporting,safety_2025.csv,2026-06-23
+Paracatu,Brazil,South America,2025,Community,Community investment,2684582.0,USD,2738274.0,Community Reporting,community_2025.csv,2026-06-23
+Tasiast,Mauritania,Africa,2025,Production,Ore processed,42532.5,kt,43808.0,Operations Reporting,production_2025.csv,2026-06-23
+Tasiast,Mauritania,Africa,2025,Production,Gold equivalent ounces produced,430.5,koz,452.0,Operations Reporting,production_2025.csv,2026-06-23
+Tasiast,Mauritania,Africa,2025,Energy,Total energy consumed,4136726.0,GJ,4012624.0,Sustainability Reporting,energy_2025.csv,2026-06-23
+Tasiast,Mauritania,Africa,2025,Energy,Renewable energy consumed,1632716.0,GJ,1763333.0,Sustainability Reporting,energy_2025.csv,2026-06-23
+Tasiast,Mauritania,Africa,2025,Water,Water withdrawn,13658230.0,m3,13111901.0,Environmental Reporting,water_2025.csv,2026-06-23
+Tasiast,Mauritania,Africa,2025,Water,Water recycled,9243634.0,m3,9798252.0,Environmental Reporting,water_2025.csv,2026-06-23
+Tasiast,Mauritania,Africa,2025,GHG Emissions,Scope 1 emissions,238346.0,tonnes CO2e,226429.0,Environmental Reporting,ghg_emissions_2025.csv,2026-06-23
+Tasiast,Mauritania,Africa,2025,GHG Emissions,Scope 2 emissions,99047.0,tonnes CO2e,93104.0,Environmental Reporting,ghg_emissions_2025.csv,2026-06-23
+Tasiast,Mauritania,Africa,2025,Safety,TRIFR,0.58,rate,0.49,Safety Reporting,safety_2025.csv,2026-06-23
+Tasiast,Mauritania,Africa,2025,Community,Community investment,2121065.0,USD,2163486.0,Community Reporting,community_2025.csv,2026-06-23
+Fort Knox,United States,North America,2025,Production,Ore processed,32307.7,kt,33277.0,Operations Reporting,production_2025.csv,2026-06-23
+Fort Knox,United States,North America,2025,Production,Gold equivalent ounces produced,345.1,koz,362.0,Operations Reporting,production_2025.csv,2026-06-23
+Fort Knox,United States,North America,2025,Energy,Total energy consumed,2774818.0,GJ,2691573.0,Sustainability Reporting,energy_2025.csv,2026-06-23
+Fort Knox,United States,North America,2025,Energy,Renewable energy consumed,1193362.0,GJ,1288831.0,Sustainability Reporting,energy_2025.csv,2026-06-23
+Fort Knox,United States,North America,2025,Water,Water withdrawn,10679035.0,m3,10251874.0,Environmental Reporting,water_2025.csv,2026-06-23
+Fort Knox,United States,North America,2025,Water,Water recycled,6531842.0,m3,6923753.0,Environmental Reporting,water_2025.csv,2026-06-23
+Fort Knox,United States,North America,2025,GHG Emissions,Scope 1 emissions,190400.0,tonnes CO2e,180880.0,Environmental Reporting,ghg_emissions_2025.csv,2026-06-23
+Fort Knox,United States,North America,2025,GHG Emissions,Scope 2 emissions,72863.0,tonnes CO2e,68491.0,Environmental Reporting,ghg_emissions_2025.csv,2026-06-23
+Fort Knox,United States,North America,2025,Safety,TRIFR,0.39,rate,0.33,Safety Reporting,safety_2025.csv,2026-06-23
+Fort Knox,United States,North America,2025,Community,Community investment,1616635.0,USD,1648968.0,Community Reporting,community_2025.csv,2026-06-23
+Bald Mountain,United States,North America,2025,Production,Ore processed,30887.4,kt,31814.0,Operations Reporting,production_2025.csv,2026-06-23
+Bald Mountain,United States,North America,2025,Production,Gold equivalent ounces produced,309.3,koz,325.0,Operations Reporting,production_2025.csv,2026-06-23
+Bald Mountain,United States,North America,2025,Energy,Total energy consumed,2518804.0,GJ,2443240.0,Sustainability Reporting,energy_2025.csv,2026-06-23
+Bald Mountain,United States,North America,2025,Energy,Renewable energy consumed,996545.0,GJ,1076269.0,Sustainability Reporting,energy_2025.csv,2026-06-23
+Bald Mountain,United States,North America,2025,Water,Water withdrawn,8961501.0,m3,8603041.0,Environmental Reporting,water_2025.csv,2026-06-23
+Bald Mountain,United States,North America,2025,Water,Water recycled,5775859.0,m3,6122411.0,Environmental Reporting,water_2025.csv,2026-06-23
+Bald Mountain,United States,North America,2025,GHG Emissions,Scope 1 emissions,162625.0,tonnes CO2e,154494.0,Environmental Reporting,ghg_emissions_2025.csv,2026-06-23
+Bald Mountain,United States,North America,2025,GHG Emissions,Scope 2 emissions,62886.0,tonnes CO2e,59113.0,Environmental Reporting,ghg_emissions_2025.csv,2026-06-23
+Bald Mountain,United States,North America,2025,Safety,TRIFR,0.35,rate,0.3,Safety Reporting,safety_2025.csv,2026-06-23
+Bald Mountain,United States,North America,2025,Community,Community investment,1404912.0,USD,1433010.0,Community Reporting,community_2025.csv,2026-06-23
+Round Mountain,United States,North America,2025,Production,Ore processed,31986.6,kt,32946.0,Operations Reporting,production_2025.csv,2026-06-23
+Round Mountain,United States,North America,2025,Production,Gold equivalent ounces produced,370.1,koz,389.0,Operations Reporting,production_2025.csv,2026-06-23
+Round Mountain,United States,North America,2025,Energy,Total energy consumed,2920402.0,GJ,2832790.0,Sustainability Reporting,energy_2025.csv,2026-06-23
+Round Mountain,United States,North America,2025,Energy,Renewable energy consumed,1269854.0,GJ,1371442.0,Sustainability Reporting,energy_2025.csv,2026-06-23
+Round Mountain,United States,North America,2025,Water,Water withdrawn,12106737.0,m3,11622468.0,Environmental Reporting,water_2025.csv,2026-06-23
+Round Mountain,United States,North America,2025,Water,Water recycled,6752567.0,m3,7157721.0,Environmental Reporting,water_2025.csv,2026-06-23
+Round Mountain,United States,North America,2025,GHG Emissions,Scope 1 emissions,191942.0,tonnes CO2e,182345.0,Environmental Reporting,ghg_emissions_2025.csv,2026-06-23
+Round Mountain,United States,North America,2025,GHG Emissions,Scope 2 emissions,76424.0,tonnes CO2e,71839.0,Environmental Reporting,ghg_emissions_2025.csv,2026-06-23
+Round Mountain,United States,North America,2025,Safety,TRIFR,0.42,rate,0.36,Safety Reporting,safety_2025.csv,2026-06-23
+Round Mountain,United States,North America,2025,Community,Community investment,1661071.0,USD,1694292.0,Community Reporting,community_2025.csv,2026-06-23
+La Coipa,Chile,South America,2025,Production,Ore processed,26532.4,kt,27328.0,Operations Reporting,production_2025.csv,2026-06-23
+La Coipa,Chile,South America,2025,Production,Gold equivalent ounces produced,264.8,koz,278.0,Operations Reporting,production_2025.csv,2026-06-23
+La Coipa,Chile,South America,2025,Energy,Total energy consumed,2195159.0,GJ,2129304.0,Sustainability Reporting,energy_2025.csv,2026-06-23
+La Coipa,Chile,South America,2025,Energy,Renewable energy consumed,900471.0,GJ,972509.0,Sustainability Reporting,energy_2025.csv,2026-06-23
+La Coipa,Chile,South America,2025,Water,Water withdrawn,8674782.0,m3,8327791.0,Environmental Reporting,water_2025.csv,2026-06-23
+La Coipa,Chile,South America,2025,Water,Water recycled,4977018.0,m3,5275639.0,Environmental Reporting,water_2025.csv,2026-06-23
+La Coipa,Chile,South America,2025,GHG Emissions,Scope 1 emissions,135359.0,tonnes CO2e,128591.0,Environmental Reporting,ghg_emissions_2025.csv,2026-06-23
+La Coipa,Chile,South America,2025,GHG Emissions,Scope 2 emissions,53149.0,tonnes CO2e,49960.0,Environmental Reporting,ghg_emissions_2025.csv,2026-06-23
+La Coipa,Chile,South America,2025,Safety,TRIFR,0.31,rate,0.26,Safety Reporting,safety_2025.csv,2026-06-23
+La Coipa,Chile,South America,2025,Community,Community investment,1267925.0,USD,1293284.0,Community Reporting,community_2025.csv,2026-06-23
+Paracatu,Brazil,South America,2025,Water,Water Withdrawn,15850000,m³,15200000,Environmental Reporting,water_2025.csv,2026-06-23
+Tasiast,Mauritania,Africa,2025,GHG Emissions,Scope 1 emissions,,tonnes CO2e,210000,Environmental Reporting,ghg_emissions_2025.csv,2026-06-23
+La Coipa,Chile,South America,2024,Safety,TRIFR,0.31,percentage,0.26,Safety Reporting,safety_2024.csv,2026-06-23

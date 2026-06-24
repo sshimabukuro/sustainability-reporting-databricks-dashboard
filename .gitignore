@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Databricks / local temporary files
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.venv/
+venv/
+
+# Large local exports
+*.parquet
+*.delta
